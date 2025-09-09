@@ -108,6 +108,7 @@ function Cart({ cart, items, order }) {
       });
       if (response.ok) {
         console.log('Order submitted successfully');
+        navigate(`/orders?orderId=${3}&orderType=${orderType}`);
         // ... other code ...
       } else {
         console.error('Error submitting order:', response.statusText);

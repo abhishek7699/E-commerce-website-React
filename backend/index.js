@@ -523,7 +523,7 @@ let all_product= [
 const mysqlConnection = mysql.createPool({
     host: 'localhost',
     user: 'root',
-    password: 'root',
+    password: 'root1234',
     database: 'ReactDB',
   });
 // Middleware
@@ -835,7 +835,7 @@ app.post('/storeOrder', (req, res) => {
   };
   
   // Call the function to insert products
-  //insertProducts();
+ //insertProducts();
   
 
   app.post('/addProduct', (req, res) => {
